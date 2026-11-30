@@ -5,7 +5,7 @@
 class Sbomasm < Formula
   desc "sbomasm: The Complete SBOM Management Toolkit"
   homepage "https://github.com/interlynk-io/sbomasm"
-  version "2.1.2"
+  version "2.1.3"
   license "Apache-2.0"
 
   livecheck do
@@ -16,24 +16,24 @@ class Sbomasm < Formula
   on_macos do
     on_intel do
       url "https://github.com/interlynk-io/sbomasm/releases/download/v#{version}/sbomasm_#{version}_Darwin_x86_64.tar.gz"
-      sha256 "6dd31bcae19f0316e9b7efc31a248c55ef1ff1e6890f5bc460559f783adb596e"
+      sha256 "eb7c0c401317d4a2b39fe0d205c0c156d6c1c60a7a273eec2694e6617b6f2e77"
     end
 
     on_arm do
       url "https://github.com/interlynk-io/sbomasm/releases/download/v#{version}/sbomasm_#{version}_Darwin_arm64.tar.gz"
-      sha256 "46f0b363e287c830bc77be23b3c3c9b8f4ba79fdb511705cf333c6e0140e78b5"
+      sha256 "f3b5141cbb68d3bcbd00c6aa2c5eca8fc67420a4f40eda1370138be43555fce4"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/interlynk-io/sbomasm/releases/download/v#{version}/sbomasm_#{version}_Linux_x86_64.tar.gz"
-      sha256 "d366e32bb25b9bdd6dac3655fa3d238b9eddd2d385dc7fb49364a9cca5bdba46"
+      sha256 "fa94e721c867015d42f659c968bee53952c8b5ead8844dd4f41f4cacaad60c8a"
     end
 
     on_arm do
       url "https://github.com/interlynk-io/sbomasm/releases/download/v#{version}/sbomasm_#{version}_Linux_arm64.tar.gz"
-      sha256 "38addc75d7ecfe483639d44e2ad4dd14bcb00cc9e147d658b23c8b5935480b82"
+      sha256 "45ee828d9b2fa6edec8215a991f562c2bd82871c164c3719fd42022135b3e1e1"
     end
   end
 
