@@ -5,7 +5,7 @@
 class Sbommv < Formula
   desc "SBOM Move - Automate build and transfer of SBOMs across systems"
   homepage "https://github.com/interlynk-io/sbommv"
-  version "v1.0.2"
+  version "v1.0.3"
   license "Apache-2.0"
 
   livecheck do
@@ -16,24 +16,24 @@ class Sbommv < Formula
   on_macos do
     on_intel do
       url "https://github.com/interlynk-io/sbommv/releases/download/#{version}/sbommv-darwin-amd64", using: :nounzip
-      sha256 "6591213fa6a178144acc1753b8f0b86c8593a37f80b6ae8008ecf1b1c7f94ce5"
+      sha256 "feb97e081b438dd651ab0c7825f95b915866e6f94df342da231f38bc8ec4e119"
     end
 
     on_arm do
       url "https://github.com/interlynk-io/sbommv/releases/download/#{version}/sbommv-darwin-arm64", using: :nounzip
-      sha256 "5bb8b7b3a604d59c2fae472a598d88e4777df8c86cbcadde3b4c1c479f1edcac"
+      sha256 "ea8e08265cd24c9f6124eec9fa355c146a26601281fa29ff81775ac68b40729f"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/interlynk-io/sbommv/releases/download/#{version}/sbommv-linux-amd64", using: :nounzip
-      sha256 "b318f70547f2d4edb9d3e532353824c737cf73ced18c5ae966df56de983898d5"
+      sha256 "838a80285c3cd45042c4b4dde36ee016af3dd9225ae777d46ed67e40f02b9f07"
     end
 
     on_arm do
       url "https://github.com/interlynk-io/sbommv/releases/download/#{version}/sbommv-linux-arm64", using: :nounzip
-      sha256 "47154f07689291738a33b7f4003dc2d0cee98030d31cddf783c512fe80e95218"
+      sha256 "51be4eeed5077a39a629a873ff465e8268af0ff528ba3d868dd78bbf6ec250ee"
     end
   end
 
