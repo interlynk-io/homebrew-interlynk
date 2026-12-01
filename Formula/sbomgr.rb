@@ -5,7 +5,7 @@
 class Sbomgr < Formula
   desc "Context-aware search tool for SBOMs"
   homepage "https://github.com/interlynk-io/sbomgr"
-  version "1.0.2"
+  version "1.0.3"
   license "Apache-2.0"
 
   livecheck do
@@ -16,24 +16,24 @@ class Sbomgr < Formula
   on_macos do
     on_intel do
       url "https://github.com/interlynk-io/sbomgr/releases/download/v#{version}/sbomgr_#{version}_Darwin_x86_64.tar.gz"
-      sha256 "02cf398a5aa65ff794dbe3ed55ea0ebf8490832fb24175ca9680c86bff9f9b37"
+      sha256 "6d7f1f8ce7c63ddff438d822da2599f51253fe7d29463732cfd0304665d2851b"
     end
 
     on_arm do
       url "https://github.com/interlynk-io/sbomgr/releases/download/v#{version}/sbomgr_#{version}_Darwin_arm64.tar.gz"
-      sha256 "d7bda36f4546248e890843ba28c7c4fb3d0c6fc1c3fcba81fbfcca1d6c1e678d"
+      sha256 "e4fced043598f9cbc7a70514fbdb5143547ef38a0ac7748ae30e7ef6f662ba52"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/interlynk-io/sbomgr/releases/download/v#{version}/sbomgr_#{version}_Linux_x86_64.tar.gz"
-      sha256 "950e1f93c02fab124717ceb9cb895c93ebb90ab0f0e914a2bbbff1896fba3782"
+      sha256 "a00cb073e50a02e9d8a7503caf13c6ed66e7e273e24f73f44ac8651f3ef047bf"
     end
 
     on_arm do
       url "https://github.com/interlynk-io/sbomgr/releases/download/v#{version}/sbomgr_#{version}_Linux_arm64.tar.gz"
-      sha256 "9c436ac1a3787753e07607e281f83c5cd0b0cbf4e6af541603884e0bbed28588"
+      sha256 "f718c56369352d725310ec0f4b365f1fd8261f9bc8712171e1aaa3d898ef35a0"
     end
   end
 
